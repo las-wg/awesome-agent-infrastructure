@@ -38,6 +38,11 @@ A repository of AI agent-specific infrastructure papers, repositories, and proto
 
 - "IDs for AI Systems". Chan et al. [paper](https://arxiv.org/abs/2406.12137)
 
+
+## Open-Source Projects
+
+- [TWZRD Agent Intel](https://intel.twzrd.xyz) — Verifiable trust receipts for Solana AI agents. Cryptographically signed `twzrd.receipt.v5` attestations proving agent wallet identity and on-chain trust score. MCP-native (streamable-http, zero-install). Tools: `score_agent`, `preflight_check`, `get_trust_receipt` (HTTP 402).
+
 # Monitoring
 
 ## Papers
