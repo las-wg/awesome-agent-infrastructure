@@ -38,6 +38,10 @@ A repository of AI agent-specific infrastructure papers, repositories, and proto
 
 - "IDs for AI Systems". Chan et al. [paper](https://arxiv.org/abs/2406.12137)
 
+## Open-Source Projects
+
+- TWZRD Agent Intel [website](https://intel.twzrd.xyz) — Trust scoring MCP server for AI agents on Solana. Verify agent wallet identity before x402 micropayments. MCP: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
+
 # Monitoring
 
 ## Papers
