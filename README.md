@@ -50,6 +50,7 @@ A repository of AI agent-specific infrastructure papers, repositories, and proto
 
 - LangFuse [code](https://github.com/langfuse/langfuse)
 - OpenLit [code](https://github.com/openlit/openlit)
+- ax [code](https://github.com/Necmttn/ax) - Local transcript and telemetry graph for monitoring Claude Code, Codex, Cursor, OpenCode, and Pi agent sessions.
 
 ## Closed-Source Projects
 
@@ -118,4 +119,3 @@ Too broad to be featured here; see [awesome-multi-agent-papers](https://github.c
 ### 2025
 
 - "Infrastructure for AI Agents". Chan et al. [paper](https://arxiv.org/abs/2501.10114)
-
