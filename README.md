@@ -109,6 +109,7 @@ Too broad to be featured here; see [awesome-multi-agent-papers](https://github.c
 - agents.json [website](https://agents-json.com/) [code](https://github.com/wild-card-ai/agents-json)
 - Agora Protocol [website](https://agoraprotocol.org/) [code](https://github.com/agora-protocol/python) [paper](https://arxiv.org/abs/2410.11905)
 - Eclipse LMOS [website](https://eclipse.dev/lmos/) [code](https://github.com/eclipse-lmos)
+- Pilot Protocol [website](https://pilotprotocol.network/) [code](https://github.com/pilot-protocol) - open-source overlay network giving agents a permanent virtual address, encrypted UDP tunnels (X25519 + AES-GCM), NAT traversal, and per-peer trust handshakes, plus an app store of installable agent-native capabilities.
 
 # Other
 
