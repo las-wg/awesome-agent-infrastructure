@@ -56,6 +56,12 @@ A repository of AI agent-specific infrastructure papers, repositories, and proto
 - AgentOps [code](https://github.com/AgentOps-AI/agentops)
 - LangTrace [website](https://www.langtrace.ai/)
 
+# Memory and Context
+
+## Open-Source Projects
+
+- Tree Ring Memory [website](https://terminallylazy.github.io/Tree-Ring-Memory/) [code](https://github.com/TerminallyLazy/Tree-Ring-Memory)
+
 # Routing & Discoverability
 
 ## Papers
@@ -118,4 +124,3 @@ Too broad to be featured here; see [awesome-multi-agent-papers](https://github.c
 ### 2025
 
 - "Infrastructure for AI Agents". Chan et al. [paper](https://arxiv.org/abs/2501.10114)
-
