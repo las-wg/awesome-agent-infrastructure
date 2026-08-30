@@ -25,6 +25,7 @@ A repository of AI agent-specific infrastructure papers, repositories, and proto
 
 - LLM Sandbox [code](https://github.com/vndee/llm-sandbox)
 - Guardrails AI [code](https://github.com/guardrails-ai/guardrails)
+- SandBase Harness [code](https://github.com/sandbaseai/sandbase-harness) [installation](https://github.com/sandbaseai/sandbase-harness/blob/main/llms-install.md)
 
 # Identity and Authorization
 
@@ -118,4 +119,3 @@ Too broad to be featured here; see [awesome-multi-agent-papers](https://github.c
 ### 2025
 
 - "Infrastructure for AI Agents". Chan et al. [paper](https://arxiv.org/abs/2501.10114)
-
